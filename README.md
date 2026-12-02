@@ -65,13 +65,6 @@ Builder of calm, focused systems for daily life &amp; digital products.
 <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"/>
 </p>
 
-## 📊 إحصاءات GitHub
-
-<p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ettouktio&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f1419&title_color=5dc9b8&icon_color=4a9a8e&text_color=a8b2c1" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ettouktio&layout=compact&hide_border=true&bg_color=0f1419&title_color=5dc9b8&text_color=a8b2c1" alt="Top languages" />
-</p>
-
 ## ✍️ مبدأ العمل
 
 > «لا تبحث عن يوم مثالي؛ ابنِ نظاماً يعمل حتى في أيامك السيئة.»
