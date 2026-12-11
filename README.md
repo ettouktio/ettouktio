@@ -119,4 +119,6 @@
 
 <div align="center" style="margin: 12px 0;">
   <img src="../assets/footer.svg" alt="Footer banner" width="350" style="border-radius: 8px; margin: 5px;">
+<div align="center" style="margin: 12px 0;">
+  <img src="../assets/footer.svg" alt="Footer banner" width="350" style="border-radius: 8px; margin: 5px;">
 </div>
