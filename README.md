@@ -7,7 +7,7 @@
 <hr style="border: 0; border-top: 1px solid var(--color-divider, #3a4250); margin: 28px 0;">
 
 <div align="center" style="margin: 12px 0;">
-  <img src="assets/header.svg" alt="Header banner" width="350" style="border-radius: 8px; margin: 5px;">
+  <img src="https://camo.githubusercontent.com/7b6633bc590de04b104790e025bb74b9fb3cb4dbc9a573a62ea3fc00cc62e12c/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e7426746578743d48656c6c6f21266865696768743d3130302673656374696f6e3d686561646572" alt="Header banner" width="350" style="border-radius: 8px; margin: 5px;">
 </div>
 
 ## 📋 من أنا؟
@@ -106,5 +106,5 @@
 </p>
 
 <div align="center" style="margin: 12px 0;">
-  <img src="assets/footer.svg" alt="Footer banner" width="350" style="border-radius: 8px; margin: 5px;">
+  <img src="https://camo.githubusercontent.com/ac974c9862162fe1969d5448d934484ef4c05dc1d483d304e0d323519ceaa7f6/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e74266865696768743d3130302673656374696f6e3d666f6f746572" alt="Footer banner" width="350" style="border-radius: 8px; margin: 5px;">
 </div>
