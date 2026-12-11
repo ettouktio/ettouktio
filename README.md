@@ -4,6 +4,10 @@
 
 <h1>أسامة التكتي<br/><sub>Oussama Ettoukti</sub></h1>
 
+<div align="center" style="margin: 12px 0;">
+  <img src="../assets/header.svg" alt="Header banner" width="350" style="border-radius: 8px; margin: 5px;">
+</div>
+
 <p>
 <b>أبني أنظمة هادئة ومنظّمة للحياة اليومية والمنتجات الرقمية.</b><br/>
 <i>Calm, focused systems for everyday life and digital products.</i>
@@ -45,7 +49,7 @@
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <h3>🔒 الخصوصية أولاً</h3>
+      <h3>🔒 الخصوصية Firstly</h3>
       <p>بياناتك تبقى على جهازك.</p>
     </td>
     <td align="center" width="50%" valign="top">
@@ -111,4 +115,8 @@
 
 <div align="center">
 <sub>صُنع بعناية · Made with care — © 2026 Oussama Ettoukti</sub>
+</div>
+
+<div align="center" style="margin: 12px 0;">
+  <img src="../assets/footer.svg" alt="Footer banner" width="350" style="border-radius: 8px; margin: 5px;">
 </div>
