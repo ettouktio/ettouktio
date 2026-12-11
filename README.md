@@ -4,12 +4,11 @@
   منصة متكاملة لتنظيم الوقت، تتبع العادات، إدارة المنتجات الرقمية، وبدء العمل الحر — جميع الأدوات تعمل في ملف HTML واحد بدون إنترنت.
 </p>
 
-<div align="center" style="margin: 20px 0;">
-  <img src="assets/header.svg" alt="Header banner" width="200" style="border-radius: 8px; margin: 5px;">
-  <img src="assets/footer.svg" alt="Footer banner" width="200" style="border-radius: 8px; margin: 5px;">
-</div>
-
 <hr style="border: 0; border-top: 1px solid var(--color-divider, #3a4250); margin: 28px 0;">
+
+<div align="center" style="margin: 12px 0;">
+  <img src="assets/header.svg" alt="Header banner" width="200" style="border-radius: 8px; margin: 5px;">
+</div>
 
 ## 📋 من أنا؟
 
@@ -105,3 +104,7 @@
   <sub>🛡️ "الأمن ليس منتجًا، بل عملية"</sub><br>
   <sub>© 2026 Oussama Ettoukti • جميع الحقوق محفوظة • تم البناء باستخدام HTML/CSS/JS فانيليا</sub>
 </p>
+
+<div align="center" style="margin: 12px 0;">
+  <img src="assets/footer.svg" alt="Footer banner" width="200" style="border-radius: 8px; margin: 5px;">
+</div>
