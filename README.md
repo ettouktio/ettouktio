@@ -5,7 +5,7 @@
 <h1>أسامة التكتي<br/><sub>Oussama Ettoukti</sub></h1>
 
 <div align="center" style="margin: 12px 0;">
-  <img src="header.svg" alt="Header banner" width="350" style="border-radius: 8px; margin: 5px;">
+  <img src="header.svg" alt="Header banner" width="850" style="border-radius: 8px; margin: 5px;">
 </div>
 
 <p>
@@ -118,5 +118,5 @@
 </div>
 
 <div align="center" style="margin: 12px 0;">
-  <img src="footer.svg" alt="Footer banner" width="350" style="border-radius: 8px; margin: 5px;">
+  <img src="footer.svg" alt="Footer banner" width="850" style="border-radius: 8px; margin: 5px;">
 </div>
